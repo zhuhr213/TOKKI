@@ -4,6 +4,8 @@ TOKKI predicts an eCLIP immunoprecipitation (IP) profile at nucleotide resolutio
 
 This repository accompanies *Context-aware profiling of RNA–protein interactions links recognition motifs to neurodegeneration genetic variants*.
 
+[![Figure 1. TOKKI encodes the target and its flanks, uses cross-attention to predict a 256-nt eCLIP profile, and identifies sequence motifs.](docs/figures/figure1.png)](docs/figures/figure1.pdf)
+
 ## Quick start
 
 Run these commands from the repository root. The example creates two small synthetic assays, fits a model in K562, and applies the same checkpoint to the HepG2 test split. The generated numbers illustrate the workflow only.
