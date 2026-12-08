@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokki"
+version = "0.1.0"
+description = "Nucleotide-resolution prediction of eCLIP profiles from sequence context"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.3", "numpy>=1.24", "h5py>=3.8", "scipy>=1.10"]
+
+[project.optional-dependencies]
+genomics = ["pysam>=0.22", "pyBigWig>=0.3.22"]
+notebooks = ["jupyterlab>=4", "matplotlib>=3.7", "ipykernel>=6"]
+
+[tool.setuptools.packages.find]
+include = ["tokki", "motifs"]
+
+[tool.setuptools.package-data]
+tokki = ["*.cpp"]
+motifs = ["figure6_membership.tsv"]
